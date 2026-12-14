@@ -204,4 +204,4 @@ The jar is written to `build/libs/`. It needs Java 25.
 
 ## License
 
-MIT. See [LICENSE](LICENSE).
+GPL 3.0 only (GPL-3.0-only). Copyright (C) 2026 EXTANT APE. See [LICENSE](LICENSE) and [NOTICE](NOTICE). Releases before this change were MIT and stay MIT.

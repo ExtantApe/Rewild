@@ -46,4 +46,5 @@ tasks.test {
 tasks.jar {
     archiveBaseName.set("Rewild")
     from("LICENSE")
+    from("NOTICE")
 }

@@ -1,0 +1,11 @@
+{
+  "products": [
+    {
+      "name": "plugin",
+      "version": {
+        "kind": "gradle-kts"
+      },
+      "tagFormat": "v{version}"
+    }
+  ]
+}

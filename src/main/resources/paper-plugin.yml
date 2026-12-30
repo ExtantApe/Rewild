@@ -22,6 +22,9 @@ dependencies:
     CoreProtect:
       load: BEFORE
       required: false
+    Magic:
+      load: BEFORE
+      required: false
     BlueMap:
       load: BEFORE
       required: false

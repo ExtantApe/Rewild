@@ -90,6 +90,26 @@ Wherever the Magic plugin is running, Rewild keeps its blocks and automata in pl
 - **Trash and undo.** Every region file a run touches is copied to `plugins/Rewild/trash/<date>/<run>/` first, at the same path it has under the server folder. Copies are kept 30 days. `/rewild undo <run>` puts the run's chunks back at the next restart, including their entities and points of interest, and discards anything built there since.
 - **Crash-safe.** Each file is rewritten through a temporary file and an atomic rename. A journal records progress, so a crash at any point either finishes the run at the next start or rolls it back from the trash copies. What's kept is worked out again from the trash copy, so a resumed run keeps exactly the same blocks.
 
+## Requires, works with and required by
+
+**Requires:** Paper 26.1 or newer on Java 25. Nothing else. Every plugin below is optional, and Rewild starts with none of them.
+
+**Works with** (all optional, and Rewild loads after each one that is installed):
+
+| Plugin | What Rewild does with it |
+| --- | --- |
+| GriefPrevention | Keeps claims, and one chunk around each. The only claim plugin supported. With no claim plugin, set `claims.plugin: none`. |
+| Multiverse-Core | Loads after it, so its worlds are known when a scan runs. |
+| Multiverse-Portals | Keeps each portal's chunks, read from its `portals.yml`. |
+| LanternGraves | Keeps a chunk that holds a grave. |
+| CoreProtect | Loads after it. |
+| BlueMap | Draws a map layer of what is kept and what can rewild. |
+| Magic | Keeps its blocks and automata and lets it put back what its spells change. List Magic worlds in `magic.worlds`; in those worlds nothing resets or heals unless Magic is running. Magic is found while the server runs, so it has no load-order entry. |
+
+Other plugins can mark their own areas as kept; see [For plugin authors](#for-plugin-authors).
+
+**Required by:** no plugin in the EXTANT APE set depends on Rewild.
+
 ## Install
 
 1. Put `Rewild-<version>.jar` in `plugins/`, next to GriefPrevention.

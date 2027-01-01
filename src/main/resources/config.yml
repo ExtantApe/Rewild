@@ -108,7 +108,7 @@ run:
   approval-expires-days: 7
   # Tell players in a world when a run there is approved, without saying where.
   warn-players: true
-  warn-message: "<gray>Some untouched wild land in this world will refresh at the next restart. Builds, claims and paths are never touched."
+  warn-message: "<gray>Wild land refreshes at restart. Builds, claims and paths stay."
 
 trash:
   # Removed chunks are copied here first, so /rewild undo can bring them back. Older trash is cleared at startup.

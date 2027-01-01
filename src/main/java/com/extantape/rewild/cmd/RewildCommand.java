@@ -477,8 +477,8 @@ public final class RewildCommand implements BasicCommand {
             if (!respect.ignored(n)) line = line.append(Component.text(" ")).append(button("Ignore", "/rewild plugins ignore " + n, "Don't listen to " + n));
             sender.sendMessage(line);
         }
-        if (!open.isEmpty()) sender.sendMessage(Component.text("Ignore the " + open.size() + " without an answer: ", NamedTextColor.GRAY)
-                .append(button("Ignore the rest", "/rewild plugins ignore-rest", "Answer ignore for every plugin without an answer")));
+        if (!open.isEmpty()) sender.sendMessage(button("Ignore the rest (" + open.size() + ")", "/rewild plugins ignore-rest",
+                "Answer ignore for every plugin without an answer"));
     }
 
     private void protect(CommandSender sender, String[] args) throws IOException {

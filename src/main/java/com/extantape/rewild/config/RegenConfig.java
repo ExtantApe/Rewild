@@ -56,7 +56,7 @@ public final class RegenConfig {
         minGroupSize = positive(c, "run.min-group-size", 1);
         approvalExpiresDays = positive(c, "run.approval-expires-days", 7);
         warnPlayers = bool(c, "run.warn-players", true);
-        warnMessage = string(c, "run.warn-message", "Some untouched wild land in this world will refresh at the next restart.");
+        warnMessage = string(c, "run.warn-message", "Wild land refreshes at restart. Builds, claims and paths stay.");
         trashKeepDays = positive(c, "trash.keep-days", 30);
         blueMap = bool(c, "bluemap.enabled", false);
         healExplosions = bool(c, "healing.explosions", true);

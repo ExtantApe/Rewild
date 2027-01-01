@@ -54,10 +54,10 @@ public final class Preview {
             if (old != null) old.cancel();
             p.sendMessage(Component.text("Preview for " + SECONDS + "s: ", NamedTextColor.GRAY)
                     .append(Component.text("red resets", NamedTextColor.RED)).append(Component.text(", "))
-                    .append(Component.text("orange resets below ground", NamedTextColor.GOLD)).append(Component.text(", "))
+                    .append(Component.text("orange deep", NamedTextColor.GOLD)).append(Component.text(", "))
                     .append(Component.text("green kept", NamedTextColor.GREEN)).append(Component.text(", "))
-                    .append(Component.text("yellow waiting", NamedTextColor.YELLOW)).append(Component.text(", "))
-                    .append(Component.text("grey unknown", NamedTextColor.GRAY)).append(Component.text(". /rewild why explains one chunk.", NamedTextColor.GRAY)));
+                    .append(Component.text("yellow waits", NamedTextColor.YELLOW)).append(Component.text(", "))
+                    .append(Component.text("grey unknown", NamedTextColor.GRAY)).append(Component.text(". /rewild why", NamedTextColor.GRAY)));
             if (r.problem() != null) p.sendMessage(Component.text("Nothing here resets right now: " + r.problem(), NamedTextColor.RED));
             int[] ticks = {0};
             BukkitTask task = Bukkit.getScheduler().runTaskTimer(plugin, () -> {
